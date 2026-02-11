@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus Connect - Student Registration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    /* Internal CSS */
+    .hero-note {
+      background: rgba(255, 255, 255, 0.85);
+      border-left: 5px solid #198754;
+      padding: 14px;
+      margin-top: 15px;
+      border-radius: 8px;
+    }
+
+    #quickLinks a {
+      text-decoration: none;
+      color: #0d6efd;
+      font-weight: 600;
+    }
+
+    #quickLinks a:hover {
+      color: #198754;
+    }
+  </style>
+</head>
+<body id="top">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Campus Connect</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#registration">Register</a></li>
+          <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="courses.html">More Pages</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Resources</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#gallery">Campus Gallery</a></li>
+              <li><a class="dropdown-item" href="#contact">Contact</a></li>
+              <li><a class="dropdown-item" target="_blank" href="https://getbootstrap.com/docs/5.3/getting-started/introduction/">Bootstrap Docs (New Tab)</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero-section text-light py-5">
+    <div class="container">
+      <h1 class="display-5 fw-bold">Student Registration Portal</h1>
+      <p class="lead">A responsive HTML5 + Bootstrap sample covering forms, tables, lists, links, images, and CSS styling.</p>
+      <p class="hero-note">This block uses <strong>internal CSS</strong> for layout and color accents.</p>
+    </div>
+  </header>
+
+  <main class="container my-5">
+    <section id="quickLinks" class="mb-5">
+      <h2 class="section-title">Quick Links (In-Page Navigation)</h2>
+      <p>
+        Jump to: <a href="#registration">Registration Form</a> |
+        <a href="#courses">Course Table</a> |
+        <a href="#gallery">Image Gallery</a> |
+        <a href="#contact">Contact</a>
+      </p>
+    </section>
+
+    <section class="mb-5">
+      <h2 class="section-title">About This Portal</h2>
+      <p>
+        This page demonstrates <mark>HTML5 elements</mark> and formatting like <strong>bold</strong>, <em>italic</em>,
+        <u>underline</u>, <small>small text</small>, and <span style="color:#dc3545;">custom font color</span>.
+      </p>
+      <p>
+        Inline style example:
+        <span style="background-color: #ffe082; padding: 4px 8px; border-radius: 6px;">Highlighted with inline CSS</span>.
+      </p>
+      <blockquote class="blockquote custom-quote mt-3">
+        <p>"Education is the passport to the future."</p>
+      </blockquote>
+    </section>
+
+    <section id="registration" class="mb-5">
+      <h2 class="section-title">Student Registration Form</h2>
+      <form class="row g-3 card-box">
+        <div class="col-md-6">
+          <label for="fullName" class="form-label">Full Name</label>
+          <input type="text" class="form-control" id="fullName" placeholder="Enter full name" required />
+        </div>
+        <div class="col-md-6">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" class="form-control" id="email" placeholder="name@example.com" required />
+        </div>
+        <div class="col-md-6">
+          <label for="password" class="form-label">Password</label>
+          <input type="password" class="form-control" id="password" />
+        </div>
+        <div class="col-md-6">
+          <label for="dob" class="form-label">Date of Birth</label>
+          <input type="date" class="form-control" id="dob" />
+        </div>
+
+        <div class="col-md-4">
+          <label for="department" class="form-label">Department (Dropdown)</label>
+          <select id="department" class="form-select">
+            <option selected disabled>Select a department</option>
+            <option>Computer Science</option>
+            <option>Electronics</option>
+            <option>Mechanical</option>
+            <option>Civil</option>
+          </select>
+        </div>
+
+        <div class="col-md-4">
+          <label class="form-label d-block">Gender</label>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="gender" id="male" />
+            <label class="form-check-label" for="male">Male</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="gender" id="female" />
+            <label class="form-check-label" for="female">Female</label>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <label class="form-label d-block">Interests</label>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="coding" />
+            <label class="form-check-label" for="coding">Coding Club</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="sports" />
+            <label class="form-check-label" for="sports">Sports</label>
+          </div>
+        </div>
+
+        <div class="col-12">
+          <label for="about" class="form-label">About You</label>
+          <textarea id="about" class="form-control" rows="3" placeholder="Write a short bio..."></textarea>
+        </div>
+
+        <div class="col-12">
+          <button type="submit" class="btn btn-success">Submit</button>
+          <button type="reset" class="btn btn-outline-secondary">Reset</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="courses" class="mb-5">
+      <h2 class="section-title">Available Courses (Table)</h2>
+      <div class="table-responsive card-box">
+        <table class="table table-striped table-hover align-middle">
+          <thead class="table-success">
+            <tr>
+              <th>Course Code</th>
+              <th>Course Name</th>
+              <th>Duration</th>
+              <th>Credits</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>CS101</td><td>Programming Fundamentals</td><td>12 Weeks</td><td>4</td></tr>
+            <tr><td>CS204</td><td>Web Development</td><td>10 Weeks</td><td>3</td></tr>
+            <tr><td>MA110</td><td>Discrete Mathematics</td><td>14 Weeks</td><td>4</td></tr>
+            <tr><td>EC205</td><td>Digital Systems</td><td>12 Weeks</td><td>3</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="row mb-5">
+      <div class="col-md-6">
+        <h2 class="section-title">Ordered List</h2>
+        <ol class="card-box">
+          <li>Fill registration form</li>
+          <li>Verify email</li>
+          <li>Select course</li>
+          <li>Pay fees and confirm</li>
+        </ol>
+      </div>
+      <div class="col-md-6">
+        <h2 class="section-title">Unordered List</h2>
+        <ul class="card-box">
+          <li>Scholarship support</li>
+          <li>Modern labs</li>
+          <li>Placement training</li>
+          <li>Student clubs</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="gallery" class="mb-5">
+      <h2 class="section-title">Campus Images</h2>
+      <div class="row g-3">
+        <div class="col-md-4">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=60" class="img-fluid rounded shadow-sm gallery-img" alt="Campus building" />
+        </div>
+        <div class="col-md-4">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=60" class="img-fluid rounded shadow-sm gallery-img" alt="Library" />
+        </div>
+        <div class="col-md-4">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=60" class="img-fluid rounded shadow-sm gallery-img" alt="Students" />
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="mb-5">
+      <h2 class="section-title">Contact & Navigation Links</h2>
+      <p>Email: <a href="mailto:admissions@campusconnect.edu">admissions@campusconnect.edu</a></p>
+      <p>
+        Open university website in a new tab:
+        <a href="https://www.example.edu" target="_blank" rel="noopener">Visit Website</a>
+      </p>
+      <p>
+        Go to another page in this project:
+        <a href="courses.html">Course Highlights Page</a>
+      </p>
+      <a href="#top" class="btn btn-outline-success">Back to Top</a>
+    </section>
+  </main>
+
+  <footer class="py-3 text-center text-light bg-dark">
+    <p class="mb-0">&copy; 2026 Campus Connect. Built with HTML5, CSS, and Bootstrap.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
